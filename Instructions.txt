@@ -1,0 +1,184 @@
+# ==============================================================================
+# GROUP 1: HUMAN-FIRST (SECOND OPINION) PROTOCOL
+# ==============================================================================
+
+"""
+INSTRUCTIONS FOR GROUP 1:
+
+You will complete this task using the HUMAN-FIRST approach:
+
+1. FIRST: Write all your code yourself without using any AI tools
+   - Try to solve each step on your own
+   - Use only Google search, documentation, or your own knowledge
+   - Write down any problems you encounter
+
+2. AFTER you finish (or get stuck): Use AI as a reviewer
+   - Show your code to Claude/ChatGPT
+   - Ask it: "Can you review this code and suggest improvements?"
+   - Ask it to find bugs or inefficiencies
+   
+3. THEN: Decide whether to accept AI suggestions
+   - You don't have to use everything the AI suggests
+   - Make the final decisions yourself
+
+IMPORTANT: 
+- Don't use AI until you've genuinely tried yourself first
+- The AI is your code reviewer, not your pair programmer
+- You are the primary problem-solver
+
+Example prompts for AFTER you code:
+- "Review this code for bugs"
+- "Can you suggest a more efficient way to do this?"
+- "Is there anything wrong with my approach?"
+"""
+
+# ==============================================================================
+# GROUP 2: AI-FIRST (RECOMMENDATIONS FIRST) PROTOCOL
+# ==============================================================================
+
+"""
+INSTRUCTIONS FOR GROUP 2:
+
+You will complete this task using the AI-FIRST approach:
+
+1. FIRST: Ask AI to generate code for each step
+   - Show the AI the task description
+   - Ask it to write the code for you
+   - Get a working solution from AI
+
+2. THEN: Review and modify the AI's code
+   - Read through what the AI generated
+   - Make sure you understand it
+   - Test if it works
+   
+3. FINALLY: Improve or fix anything needed
+   - Change things that don't make sense
+   - Fix any errors
+   - Add your own improvements
+
+IMPORTANT:
+- Start by asking AI to solve the problem
+- Don't just blindly accept everything - you need to understand it
+- You are the reviewer and decision-maker
+
+Example prompts to START:
+- "Write Python code to load this CSV and separate positive/negative reviews"
+- "Generate code to find the most common words in text"
+- "Create a bar chart showing word frequencies"
+"""
+
+# ==============================================================================
+# GROUP 3: MIXED-INITIATIVE (CONVERSATIONAL) PROTOCOL
+# ==============================================================================
+
+"""
+INSTRUCTIONS FOR GROUP 3:
+
+You will complete this task using the MIXED-INITIATIVE approach:
+
+You and the AI work together as partners in an ongoing conversation:
+
+1. START by discussing the problem with AI
+   - Explain what you're trying to do
+   - Ask for suggestions on approach
+   - Brainstorm together
+
+2. ITERATE back and forth
+   - You might write some code, then ask AI for help
+   - AI might suggest code, then you modify it
+   - Keep having a dialogue throughout
+
+3. COLLABORATE on each step
+   - Sometimes you lead, sometimes AI leads
+   - Ask questions when stuck
+   - Refine solutions together
+
+IMPORTANT:
+- This is a conversation, not a one-way request
+- Switch between coding yourself and asking AI for help
+- Stay engaged throughout the process
+
+Example conversation flow:
+You: "I need to find common words in movie reviews. What's the best approach?"
+AI: [suggests Counter and regex]
+You: "Ok, let me try that..." [writes some code]
+You: "I got an error here, can you help?"
+AI: [suggests fix]
+You: "Great! Now how do I make a chart?"
+AI: [explains matplotlib]
+You: [implements it]
+"""
+
+# ==============================================================================
+# GROUP 4: ROLE-BASED PROTOCOL
+# ==============================================================================
+
+"""
+INSTRUCTIONS FOR GROUP 4:
+
+You will complete this task using the ROLE-BASED approach:
+
+Clear division of responsibilities:
+
+ROLES:
+- YOU (Human): The "Designer & Decision Maker"
+  - Decide what approach to take
+  - Plan the structure
+  - Make final decisions on what code to use
+  - Test and validate results
+
+- AI: The "Coder & Implementer"
+  - Write the actual code based on your instructions
+  - Implement your design decisions
+  - Provide technical implementation details
+
+HOW TO WORK:
+1. YOU decide: "I need to separate positive and negative reviews"
+2. YOU instruct AI: "Write code that filters DataFrame by rating >= 4"
+3. AI writes the code
+4. YOU test it and decide if it's acceptable
+5. YOU move to next step and repeat
+
+IMPORTANT:
+- You are always the boss/architect
+- AI is your coding assistant who implements your ideas
+- Be specific about what you want AI to code
+- You verify everything AI produces
+
+Example instructions you give AI:
+- "I want to extract words. Write a function that takes text and returns a list of words"
+- "Create a Counter object for this list. Show me the top 5."
+- "Make a horizontal bar chart with green bars for the positive words"
+"""
+
+# ==============================================================================
+# GENERAL NOTES FOR ALL GROUPS
+# ==============================================================================
+
+"""
+IMPORTANT FOR ALL PARTICIPANTS:
+
+1. TIME LIMIT: 45 minutes total
+   
+2. WHAT TO TRACK:
+   - Note when you start and finish
+   - Count how many times you interact with AI (if applicable)
+   - Note any major problems or breakthroughs
+   
+3. DELIVERABLES:
+   - Working code in Colab
+   - A visualization
+   - 2-3 sentences explaining findings
+   
+4. AI TOOLS YOU CAN USE:
+   - Claude (claude.ai)
+   - ChatGPT (chat.openai.com)
+   - GitHub Copilot (if you have it)
+   
+5. STAY IN YOUR PROTOCOL:
+   - Follow your group's specific instructions
+   - Don't switch strategies mid-way
+   - This helps us compare different approaches
+
+GOOD LUCK!
+"""
